@@ -1,100 +1,244 @@
-#  Hi, I'm Anjali Rawat
+# ✨ Hi, I'm Anjali Rawat
 
-### 📊 Aspiring Data Analyst | 🤖 AI Enthusiast | 🐍 Python Developer
+### 📊 Turning Data Into Insights • Building With Python • Exploring AI 🤖
 
-Welcome to my GitHub! I'm passionate about transforming raw data into meaningful insights and building real-world projects that solve business problems.
+> **“Behind every number is a story.
+> I’m here to find it.”** ✨
 
-Currently, I'm learning and building projects in **Data Analytics**, **Artificial Intelligence**, and **Software Development**, while sharing my learning journey through open-source repositories.
+Welcome to my little corner of GitHub! 🌙
 
----
+I'm **Anjali Rawat**, a **B.Sc. Computer Science student** and an aspiring **Data Analyst** who loves turning messy data into meaningful insights, solving analytical problems, and building projects that connect technology with real-world decisions.
 
-## 🙋🏻‍♀️ Introducing Myself
-
-Hello! I'm **Anjali Rawat**, a B.Sc. Computer Science student and an aspiring **Data Analyst & AI Enthusiast**.
-
-I enjoy exploring data, solving analytical problems, and learning how AI can be used to make smarter decisions. My goal is to continuously improve my technical skills through hands-on projects and contribute to the open-source community.
-
-### 🚀 What I Do
-
-- 📊 Analyze and explore datasets using **SQL** and **Python**
-- 📈 Build interactive dashboards using **Excel** and **Power BI**
-- 🤖 Learn and apply **Artificial Intelligence** and **Machine Learning**
-- 🐍 Create beginner-friendly Python tutorials and projects
-- 💡 Work on real-world Data Analytics case studies
-- 📚 Continuously learn new technologies and best practices
+Currently, I'm exploring the world of **Data Analytics, AI & Machine Learning** — one project, one query, and one insight at a time. 🚀
 
 ---
 
-## 🛠️ Tools & Technologies
+## 🌙 A Little About Me
 
-### Languages
-- Python
-- SQL
+🎓 **B.Sc. Computer Science Student**
 
-### Data Analytics
-- Excel
-- Power BI
-- Tableau (Learning)
+📊 **Aspiring Data Analyst**
 
-### Databases
-- MySQL
-- PostgreSQL
+🐍 **Python & SQL Enthusiast**
 
-### Libraries
-- Pandas
-- NumPy
-- Matplotlib
+📈 **Dashboard & Data Visualization Explorer**
 
-### Version Control
-- Git
-- GitHub
+🤖 **AI & Machine Learning Enthusiast**
 
----
+💡 **Problem Solver**
 
-## 📚 Projects
+🚀 **Builder of Real-World Projects**
 
-Welcome to my portfolio, where I showcase my projects.
+I believe data isn't just numbers sitting inside a table.
 
-➡️ **Portfolio Guide** *(Coming Soon)*
-
-Featured repositories:
-
-- 🐍 Python Challenge Series
-- 📊 SQL Portfolio Projects
-- 📈 Power BI Dashboards
-- 📉 Excel Dashboard Projects
-- 🛒 E-commerce Customer Analytics
-- 🚦 Road Accident Analysis
+**Data tells stories.
+SQL uncovers them.
+Python explores them.
+Dashboards visualize them.
+And insights turn them into decisions.** ✨
 
 ---
 
-## 🌱 Currently Learning
+# 🪄 My Data Toolkit
 
-- Advanced SQL
-- Python for Data Analytics
-- Artificial Intelligence
-- Machine Learning
-- Statistics
-- Data Visualization
+### 📊 Analytics
+
+`SQL` · `Python` · `Excel` · `Power BI` · `Tableau`
+
+### 🗄️ Databases
+
+`PostgreSQL` · `MySQL`
+
+### 🐍 Python
+
+`Pandas` · `NumPy` · `Matplotlib`
+
+### 🤖 AI & ML
+
+`Statistics` · `Machine Learning` · `AI Fundamentals` · `Model Evaluation`
+
+### ⚙️ Tools
+
+`Git` · `GitHub` · `Jupyter Notebook` · `VS Code`
 
 ---
 
-## 🎯 Goals
+# 🔮 Projects I've Been Building
 
-- Build impactful Data Analytics projects
-- Contribute to Open Source
-- Strengthen AI & Machine Learning skills
-- Continuously learn and grow as a Data Professional
+### 🏦 Loan Rejection Funnel Analysis
+
+**What happens between a loan application and its final decision?**
+
+A banking analytics project exploring:
+
+🔹 Application funnels
+🔹 Approval & rejection trends
+🔹 Customer risk
+🔹 Loan performance
+🔹 Business KPIs
+
+**Tech:** `PostgreSQL` · `SQL` · `Data Analytics`
 
 ---
 
-## 📫 Connect with Me
+### 💳 Financial Fraud Detection & Risk Analytics
 
+**Finding suspicious patterns hidden inside financial transactions.**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Anjali%20Rawat-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/anjali-rawat-a34b7a3a2)
+An SQL-based analytics project using the PaySim dataset to explore transaction behavior, fraud patterns, and financial risk.
 
-[![Email](https://img.shields.io/badge/Email-rawatanjali0513@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rawatanjali0513@gmail.com)
+**Tech:** `SQL` · `PostgreSQL` · `Data Cleaning` · `Fraud Analytics`
 
-[![GitHub](https://img.shields.io/badge/GitHub-anrwt12-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/anrwt12)
+---
 
-⭐ **Thank you for visiting my profile! Feel free to explore my repositories and connect with me.**
+### 🛒 Zepto SQL Analysis
+
+**Turning an e-commerce product catalog into business insights.**
+
+Exploring:
+
+💰 Pricing
+🏷️ Discounts
+📦 Inventory
+📊 Product performance
+🛍️ E-commerce trends
+
+**Tech:** `SQL` · `MySQL`
+
+---
+
+### 🚚 LogiTrack Analytics
+
+**Making logistics data easier to understand.**
+
+A data analytics project focused on data preparation, modeling, visualization, and operational insights.
+
+**Tech:** `Power BI` · `Data Modeling` · `Data Analytics`
+
+---
+
+### 📈 Vrinda Store E-commerce Analysis
+
+An interactive Excel dashboard exploring:
+
+🛍️ Sales
+👥 Customers
+📦 Orders
+💰 Revenue
+📊 Business performance
+
+**Tech:** `Excel` · `Data Visualization` · `Business Analytics`
+
+---
+
+### 🐍 Python Challenge Series
+
+A growing collection of Python challenges designed to strengthen:
+
+🧠 Logical Thinking
+🐍 Python Fundamentals
+💻 Problem Solving
+🎯 Interview Preparation
+
+---
+
+# 🌱 Currently Learning
+
+```text
+Advanced SQL              ███████████████░░░
+Python for Analytics      ████████████░░░░░░
+Power BI                  █████████████░░░░░
+Tableau                   ████████░░░░░░░░░░
+Statistics                ██████████░░░░░░░░
+Machine Learning          ███████░░░░░░░░░░░
+Artificial Intelligence   ███████░░░░░░░░░░░
+```
+
+*Always learning. Always building.* 🌱
+
+---
+
+# 🧭 My Journey
+
+```text
+Computer Science
+       ↓
+   Programming
+       ↓
+      SQL
+       ↓
+  Data Analytics
+       ↓
+ Dashboards & BI
+       ↓
+ AI & Machine Learning
+       ↓
+   Data Analyst 🚀
+```
+
+---
+
+# ✨ My Philosophy
+
+> **Learn something.
+> Build something.
+> Break something.
+> Fix it.
+> Learn again.**
+
+Every repository here represents a step in my journey.
+
+Some projects are polished.
+
+Some are experiments.
+
+Some are simply proof that I refused to stop learning.
+
+And that's the magic. ✨
+
+---
+
+# 🎯 The Bigger Dream
+
+I'm working toward becoming a **Data Professional** who can combine:
+
+**SQL + Python + Statistics + Visualization + Business Thinking + AI**
+
+My goal isn't just to analyze data.
+
+### I want to turn data into decisions. 📊 → 💡 → 🚀
+
+---
+
+# 💫 Explore My Work
+
+📊 **Data Analytics**
+🗄️ **SQL Case Studies**
+🐍 **Python Projects**
+📈 **Power BI & Excel Dashboards**
+🤖 **AI & Machine Learning**
+🛒 **E-commerce Analytics**
+🏦 **Banking & Risk Analytics**
+
+---
+
+# 🌐 Let's Connect
+
+💼 **LinkedIn**
+[www.linkedin.com/in/anjali-rawat-a34b7a3a2](http://www.linkedin.com/in/anjali-rawat-a34b7a3a2)
+
+📧 **Email**
+[rawatanjali0513@gmail.com](mailto:rawatanjali0513@gmail.com)
+
+🐙 **GitHub**
+github.com/anrwt12
+
+---
+
+## ⭐ If you find something interesting here...
+
+Feel free to explore, learn, fork, star, or connect.
+
+### Keep learning. Keep building. Keep creating magic. ✨
+
+**— Anjali Rawat**
