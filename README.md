@@ -225,15 +225,26 @@ My goal isn't just to analyze data.
 # 🌐 Let's Connect
 
 💼 **LinkedIn**
-[www.linkedin.com/in/anjali-rawat-a34b7a3a2](http://www.linkedin.com/in/anjali-rawat-a34b7a3a2)
+[Connect with me on LinkedIn](https://www.linkedin.com/in/anjali-rawat-a34b7a3a2)
+
+📺 **YouTube — AnjaliRawat_5**
+[Visit My YouTube Channel](https://www.youtube.com/@AnjaliRawat_5)
 
 📧 **Email**
 [rawatanjali0513@gmail.com](mailto:rawatanjali0513@gmail.com)
 
 🐙 **GitHub**
-github.com/anrwt12
+[github.com/anrwt12](https://github.com/anrwt12)
 
 ---
+
+## ⭐ If you find something interesting here...
+
+Feel free to explore, learn, fork, star, or connect.
+
+### Keep learning. Keep building. Keep creating magic. ✨
+
+**— Anjali Rawat**
 
 ## ⭐ If you find something interesting here...
 
