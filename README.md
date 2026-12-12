@@ -227,8 +227,6 @@ My goal isn't just to analyze data.
 💼 **LinkedIn**
 [Connect with me on LinkedIn](https://www.linkedin.com/in/anjali-rawat-a34b7a3a2)
 
-📺 **YouTube — AnjaliRawat_5**
-[Visit My YouTube Channel](https://www.youtube.com/@AnjaliRawat_5)
 
 📧 **Email**
 [rawatanjali0513@gmail.com](mailto:rawatanjali0513@gmail.com)
